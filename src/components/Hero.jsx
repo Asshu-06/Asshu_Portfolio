@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { FileText, ArrowDown } from 'lucide-react'
+import { ArrowDown } from 'lucide-react'
 import { GithubIcon, LinkedinIcon } from './Icons'
 import { profile } from '../data/profile'
 
@@ -107,10 +107,6 @@ export default function Hero() {
               <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"
                 className="text-[#AAB6C5] hover:text-[#8FB8D8] transition-colors duration-200">
                 <LinkedinIcon size={18} />
-              </a>
-              <a href={profile.resumeUrl} target="_blank" rel="noreferrer" aria-label="Resume"
-                className="text-[#AAB6C5] hover:text-[#8FB8D8] transition-colors duration-200">
-                <FileText size={18} />
               </a>
               <div className="h-px w-8 bg-[#374151]" />
               <span className="text-xs text-[#AAB6C5] font-mono">{profile.email}</span>

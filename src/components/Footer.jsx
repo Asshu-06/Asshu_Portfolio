@@ -56,7 +56,6 @@ export default function Footer() {
 
         <div className="border-t border-[#374151] pt-6 flex flex-wrap items-center justify-between gap-3">
           <p className="text-xs text-[#AAB6C5] font-mono">© {new Date().getFullYear()} Aswani Adduri</p>
-          <p className="text-xs text-[#AAB6C5] font-mono">React · Vite · Tailwind CSS</p>
         </div>
       </div>
     </footer>

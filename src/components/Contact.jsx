@@ -20,7 +20,7 @@ function FadeIn({ children, delay = 0, className = '' }) {
 const INPUT_CLASS =
   'w-full bg-[#111827] border border-[#374151] text-[#F8FAFC] placeholder-[#AAB6C5]/50 px-4 py-3 text-sm font-mono focus:outline-none focus:border-[#8FB8D8] transition-colors duration-200'
 
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID'
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mjywnkbg'
 
 export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' })
@@ -130,9 +130,7 @@ export default function Contact() {
                   <AlertCircle size={16} /> Something went wrong. Email me at {profile.email}
                 </div>
               )}
-              <p className="text-xs text-[#AAB6C5]/50 font-mono mt-1">
-                Replace <code className="text-[#8FB8D8]">YOUR_FORM_ID</code> in Contact.jsx with your Formspree endpoint to activate.
-              </p>
+
             </form>
           </FadeIn>
         </div>

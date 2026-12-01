@@ -71,14 +71,6 @@ export default function Navbar() {
         </nav>
 
         <div className="flex items-center gap-4">
-          <a
-            href="/resume.pdf"
-            target="_blank"
-            rel="noreferrer"
-            className="hidden sm:inline-flex items-center px-4 py-1.5 bg-[#8FB8D8] text-[#111827] text-xs font-bold tracking-wider uppercase hover:bg-[#A9CBE5] transition-all duration-200"
-          >
-            Resume
-          </a>
           <button
             onClick={() => setMenuOpen(o => !o)}
             className="lg:hidden text-[#AAB6C5] hover:text-[#F8FAFC] transition-colors"
@@ -110,14 +102,6 @@ export default function Navbar() {
                   {label}
                 </button>
               ))}
-              <a
-                href="/resume.pdf"
-                target="_blank"
-                rel="noreferrer"
-                className="mt-1 self-start px-4 py-2 bg-[#8FB8D8] text-[#111827] text-xs font-bold tracking-wider uppercase hover:bg-[#A9CBE5] transition-all"
-              >
-                Resume
-              </a>
             </nav>
           </motion.div>
         )}
