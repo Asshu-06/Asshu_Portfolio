@@ -26,16 +26,16 @@ const services = [
 
 export default function Services() {
   return (
-    <section id="services" className="py-28 bg-[#1F2937]">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="services" className="py-16 sm:py-24 lg:py-28 bg-[#1F2937]">
+      <div className="max-w-6xl mx-auto px-5 sm:px-6">
 
         <FadeIn>
           <p className="text-xs font-mono text-[#8FB8D8] mb-4 tracking-widest">06 / services</p>
         </FadeIn>
 
-        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-16">
+        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 sm:gap-8 mb-10 sm:mb-16">
           <FadeIn delay={0.08}>
-            <h2 className="text-4xl sm:text-5xl font-black text-[#F8FAFC] tracking-tighter max-w-md leading-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#F8FAFC] tracking-tighter max-w-md leading-tight">
               Let's Build Something<br />
               <span style={{ WebkitTextStroke: '2px #8FB8D8', color: 'transparent' }}>That Matters.</span>
             </h2>
@@ -59,7 +59,7 @@ export default function Services() {
             const Icon = svc.icon
             return (
               <FadeIn key={i} delay={0.05 * i}>
-                <div className="bg-[#1F2937] p-7 h-full flex flex-col gap-4 hover:bg-[#273548] transition-colors group">
+                <div className="bg-[#1F2937] p-5 sm:p-7 h-full flex flex-col gap-4 hover:bg-[#273548] transition-colors group">
                   <div className="p-2.5 border border-[#374151] self-start text-[#8FB8D8] group-hover:border-[#8FB8D8]/40 transition-colors">
                     <Icon size={18} />
                   </div>

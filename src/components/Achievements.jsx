@@ -21,14 +21,14 @@ export default function Achievements() {
   const certs = achievements.filter(a => a.type === 'certification')
 
   return (
-    <section id="achievements" className="py-28 bg-[#111827]">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="achievements" className="py-16 sm:py-24 lg:py-28 bg-[#111827]">
+      <div className="max-w-6xl mx-auto px-5 sm:px-6">
 
         <FadeIn>
           <p className="text-xs font-mono text-[#8FB8D8] mb-4 tracking-widest">05 / achievements</p>
         </FadeIn>
         <FadeIn delay={0.08}>
-          <h2 className="text-4xl sm:text-5xl font-black text-[#F8FAFC] tracking-tighter mb-16">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#F8FAFC] tracking-tighter mb-10 sm:mb-16">
             Recognitions & Certifications
           </h2>
         </FadeIn>
@@ -39,7 +39,7 @@ export default function Achievements() {
         <div className="grid md:grid-cols-2 gap-4 mb-14">
           {awards.map((item, i) => (
             <FadeIn key={i} delay={0.1 + 0.08 * i}>
-              <div className="border border-[#374151] bg-[#1F2937] p-7 hover:border-[#8FB8D8]/30 transition-colors h-full flex flex-col gap-4">
+              <div className="border border-[#374151] bg-[#1F2937] p-5 sm:p-7 hover:border-[#8FB8D8]/30 transition-colors h-full flex flex-col gap-4">
                 <div className="flex items-start justify-between gap-4">
                   <div className="p-2 border border-[#8FB8D8]/30 text-[#8FB8D8]">
                     <Trophy size={16} />

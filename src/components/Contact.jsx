@@ -59,28 +59,28 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="py-28 bg-[#111827]">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="contact" className="py-16 sm:py-24 lg:py-28 bg-[#111827]">
+      <div className="max-w-6xl mx-auto px-5 sm:px-6">
 
         <FadeIn>
           <p className="text-xs font-mono text-[#8FB8D8] mb-4 tracking-widest">07 / contact</p>
         </FadeIn>
 
-        <div className="grid lg:grid-cols-2 gap-16 items-start">
-          <div className="flex flex-col gap-8">
+        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
+          <div className="flex flex-col gap-6 sm:gap-8">
             <FadeIn delay={0.08}>
-              <h2 className="text-4xl sm:text-5xl font-black text-[#F8FAFC] leading-tight tracking-tighter">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#F8FAFC] leading-tight tracking-tighter">
                 Have an Idea?<br />
                 <span style={{ WebkitTextStroke: '2px #8FB8D8', color: 'transparent' }}>Let's Make It Real.</span>
               </h2>
             </FadeIn>
             <FadeIn delay={0.14}>
-              <p className="text-[#AAB6C5] text-base leading-relaxed max-w-sm">
+              <p className="text-[#AAB6C5] text-sm sm:text-base leading-relaxed">
                 Whether you're looking for a developer to join your team or someone to bring your business idea online, I'd love to hear from you.
               </p>
             </FadeIn>
             <FadeIn delay={0.2}>
-              <div className="flex flex-col gap-4">
+              <div className="flex flex-col gap-3 sm:gap-4">
                 {[
                   { href: `mailto:${profile.email}`, icon: <Mail size={15} />, label: profile.email },
                   { href: profile.linkedin, icon: <LinkedinIcon size={15} />, label: 'linkedin.com/in/aswani-adduri-442149328' },
@@ -88,8 +88,8 @@ export default function Contact() {
                 ].map(({ href, icon, label }) => (
                   <a key={label} href={href} target="_blank" rel="noreferrer"
                     className="flex items-center gap-3 text-[#AAB6C5] hover:text-[#8FB8D8] transition-colors group">
-                    <span className="p-2 border border-[#374151] group-hover:border-[#8FB8D8] transition-colors">{icon}</span>
-                    <span className="text-sm font-mono">{label}</span>
+                    <span className="p-2 border border-[#374151] group-hover:border-[#8FB8D8] transition-colors flex-shrink-0">{icon}</span>
+                    <span className="text-xs sm:text-sm font-mono break-all">{label}</span>
                   </a>
                 ))}
               </div>

@@ -21,40 +21,42 @@ function FadeIn({ children, delay = 0, className = '' }) {
 
 export default function About() {
   return (
-    <section id="about" className="py-28 bg-[#111827]">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="about" className="py-16 sm:py-24 lg:py-28 bg-[#111827]">
+      <div className="max-w-6xl mx-auto px-5 sm:px-6">
 
         <FadeIn>
-          <p className="text-xs font-mono text-[#8FB8D8] mb-4 tracking-widest">
+          <p className="text-xs font-mono text-[#8FB8D8] mb-10 tracking-widest">
             01 / about
           </p>
         </FadeIn>
 
-        <div className="grid lg:grid-cols-2 gap-16 items-start">
+        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
 
-          {/* Left — image */}
+          {/* Left — image + education */}
           <FadeIn delay={0.1}>
             <div className="flex flex-col gap-8">
-              <div className="relative">
-                <div className="relative w-full max-w-sm aspect-[4/5] overflow-hidden bg-[#1F2937]">
+              {/* Photo — constrained so offset border stays on screen */}
+              <div className="relative w-full max-w-[320px] mx-auto lg:mx-0">
+                <div className="relative overflow-hidden bg-[#1F2937] aspect-[4/5]">
                   <img
                     src={profilePhoto}
                     alt="Aswani Adduri"
                     className="w-full h-full object-cover object-top grayscale hover:grayscale-0 transition-all duration-500"
                     loading="lazy"
                   />
-                  <div className="absolute -bottom-3 -right-3 w-full h-full border border-[#8FB8D8] pointer-events-none opacity-40" />
                 </div>
+                {/* Offset border — clipped to safe area */}
+                <div className="absolute -bottom-2 -right-2 w-full h-full border border-[#8FB8D8]/30 pointer-events-none" />
               </div>
 
               {/* Education */}
-              <div className="border-t border-[#374151] pt-8 flex flex-col gap-6">
+              <div className="border-t border-[#374151] pt-6 flex flex-col gap-5">
                 <p className="text-xs font-mono text-[#8FB8D8] tracking-widest">education</p>
                 {profile.education.map((edu) => (
                   <div key={edu.degree}>
                     <p className="text-[#F8FAFC] text-sm font-semibold leading-snug">{edu.degree}</p>
                     <p className="text-[#AAB6C5] text-xs mt-1">{edu.institution}</p>
-                    <div className="flex gap-3 mt-2">
+                    <div className="flex flex-wrap gap-2 mt-2">
                       <span className="text-xs text-[#AAB6C5] border border-[#374151] px-2 py-0.5 font-mono">
                         {edu.year}
                       </span>
@@ -68,46 +70,38 @@ export default function About() {
 
           {/* Right — text */}
           <FadeIn delay={0.2}>
-            <div className="flex flex-col gap-7 lg:pt-8">
-              <h2 className="text-4xl sm:text-5xl font-black text-[#F8FAFC] leading-tight tracking-tighter">
+            <div className="flex flex-col gap-6 lg:pt-8">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#F8FAFC] leading-tight tracking-tighter">
                 A Little<br />
                 <span style={{ WebkitTextStroke: '2px #8FB8D8', color: 'transparent' }}>About Me</span>
               </h2>
 
-              <p className="text-[#AAB6C5] text-base leading-relaxed">{profile.about}</p>
+              <p className="text-[#AAB6C5] text-sm sm:text-base leading-relaxed">{profile.about}</p>
 
-              <p className="text-[#AAB6C5] text-base leading-relaxed">
+              <p className="text-[#AAB6C5] text-sm sm:text-base leading-relaxed">
                 I work across the full stack — designing clean interfaces, building server-side logic, and integrating databases. Lately I've been building AI-powered applications using LLMs and tools like the Gemini API to create practical, intelligent products.
               </p>
 
-              <p className="text-[#AAB6C5] text-base leading-relaxed">
+              <p className="text-[#AAB6C5] text-sm sm:text-base leading-relaxed">
                 Outside of development, I enjoy learning about system design, contributing to hackathons, and helping businesses establish their digital presence through freelance work.
               </p>
 
               {/* Quick facts */}
-              <div className="grid grid-cols-2 gap-px bg-[#374151] border border-[#374151] mt-2">
+              <div className="grid grid-cols-2 gap-px bg-[#374151] border border-[#374151] mt-1">
                 {[
                   { label: 'Location', value: 'Vizianagaram, AP' },
                   { label: 'Status', value: 'B.Tech — 2027' },
                   { label: 'Freelancing', value: 'Apr 2026 – Present' },
                   { label: 'Interests', value: 'AI Apps · Full Stack' },
                 ].map(({ label, value }) => (
-                  <div key={label} className="bg-[#111827] px-5 py-4 hover:bg-[#1F2937] transition-colors">
+                  <div key={label} className="bg-[#111827] px-4 py-3 sm:px-5 sm:py-4 hover:bg-[#1F2937] transition-colors">
                     <p className="text-xs font-mono text-[#8FB8D8] mb-1">{label}</p>
-                    <p className="text-sm text-[#F8FAFC] font-medium">{value}</p>
+                    <p className="text-xs sm:text-sm text-[#F8FAFC] font-medium">{value}</p>
                   </div>
                 ))}
               </div>
 
-              <div className="flex gap-4 mt-2">
-                <a
-                  href={profile.resumeUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="px-5 py-2.5 bg-[#8FB8D8] text-[#111827] text-xs font-black tracking-wider uppercase hover:bg-[#A9CBE5] transition-colors"
-                >
-                  Download Resume
-                </a>
+              <div className="flex gap-3 mt-1">
                 <a
                   href={profile.github}
                   target="_blank"

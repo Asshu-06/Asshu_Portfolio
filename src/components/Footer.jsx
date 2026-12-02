@@ -14,9 +14,9 @@ export default function Footer() {
   const scrollTo = (href) => document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' })
 
   return (
-    <footer className="border-t border-[#374151] bg-[#111827] py-12">
-      <div className="max-w-6xl mx-auto px-6">
-        <div className="grid sm:grid-cols-3 gap-10 mb-10">
+    <footer className="border-t border-[#374151] bg-[#111827] py-10 sm:py-12">
+      <div className="max-w-6xl mx-auto px-5 sm:px-6">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 sm:gap-10 mb-8 sm:mb-10">
           <div className="flex flex-col gap-3">
             <p className="text-sm font-black tracking-widest uppercase text-[#F8FAFC]">
               AA<span className="text-[#8FB8D8]">_</span>
@@ -50,7 +50,7 @@ export default function Footer() {
                 </a>
               ))}
             </div>
-            <span className="text-sm text-[#AAB6C5] font-mono">{profile.email}</span>
+            <span className="text-xs sm:text-sm text-[#AAB6C5] font-mono break-all">{profile.email}</span>
           </div>
         </div>
 
